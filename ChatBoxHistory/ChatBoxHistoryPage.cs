@@ -36,7 +36,7 @@ public static class ChatBoxHistoryPage
     private static void BuildMenu()
     {
         var page = new Page(Main.ModName, PageName);
-        _ = new Tile(Main.ModName, PageName, null, PageName, _modIcon, page, "Opens the page for ChatBox History") { DefaultPlacement = TilePlacement.Dock };
+        _ = new Tile(Main.ModName, PageName, null, PageName, _modIcon, page, "Opens the page for ChatBox History");
 
         page.MenuSubtitle = "Displays all ChatBox messages you have received this session";
 
