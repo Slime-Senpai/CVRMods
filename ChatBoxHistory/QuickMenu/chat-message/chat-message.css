@@ -5,7 +5,7 @@
     border-left-width: 8px;
     border-left-style: solid;
     /* Border left color will be player color */
-    background-color: var(--menu-primary-darker);
+    background-color: var(--menu-primary);
 }
 
 .chatbox-history-message-top {
