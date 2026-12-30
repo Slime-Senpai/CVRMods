@@ -9,11 +9,11 @@ using UnityEngine;
 using Main = Moe.Sli.ChatBoxHistory.Main;
 
 [assembly: MelonGame("ChilloutVR", "ChilloutVR")]
-[assembly: MelonInfo(typeof(Main), Main.ModName, "1.0.0", "Slimoe (Slime-Senpai)")]
-[assembly: MelonAuthorColor(255, 20, 120, 256)]
+[assembly: MelonInfo(typeof(Main), Main.ModName, "1.0.4", "Slimoe (Slime-Senpai)")]
+[assembly: MelonAuthorColor(255, 20, 120, 255)]
 [assembly: MelonColor(255, 126, 32, 220)]
-[assembly: AssemblyVersion("1.0.0")]
-[assembly: AssemblyFileVersion("1.0.0")]
+[assembly: AssemblyVersion("1.0.4")]
+[assembly: AssemblyFileVersion("1.0.4")]
 
 namespace Moe.Sli.ChatBoxHistory;
 

@@ -1,0 +1,8 @@
+<Project>
+
+    <ItemGroup>
+        <Compile Include="$(MSBuildThisFileDirectory)SlimeCategory.cs" Link="Shared/SlimeCategory.cs"/>
+        <EmbeddedResource Include="$(MSBuildThisFileDirectory)Bird.svg" Link="Shared/Bird.svg" LogicalName="Icons/Bird.svg"/>
+    </ItemGroup>
+
+</Project>

@@ -5,6 +5,7 @@ using ABI_RC.Systems.UI.UILib;
 using ABI_RC.Systems.UI.UILib.Home;
 using ABI_RC.Systems.UI.UILib.UIObjects;
 using dotmore.Collections.Generic;
+using Moe.Sli.Shared;
 
 namespace Moe.Sli.ChatBoxHistory;
 
@@ -36,7 +37,7 @@ public static class ChatBoxHistoryPage
     private static void BuildMenu()
     {
         var page = new Page(Main.ModName, PageName);
-        _ = new Tile(Main.ModName, PageName, null, PageName, _modIcon, page, "Opens the page for ChatBox History");
+        _ = new Tile(Main.ModName, PageName, SlimeCategory.AddSection("ChatBox"), PageName, _modIcon, "Opens the page for ChatBox History", page);
 
         page.MenuSubtitle = "Displays all ChatBox messages you have received this session";
 
