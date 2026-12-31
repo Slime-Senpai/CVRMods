@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>netstandard2.1</TargetFramework>
+        <Platforms>x64</Platforms>
+        <RootNamespace>Moe.Sli.FuckHoloKyle</RootNamespace>
+        <LangVersion>latest</LangVersion>
+        <DebugType>embedded</DebugType>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <CVRPath Condition="'$(CVRPath)' == ''">$(HOME)/.local/share/Steam/steamapps/common/ChilloutVR</CVRPath>
+        <!-- Pass -p:InstallToGame=false to build without copying into the game's Mods folder -->
+        <InstallToGame Condition="'$(InstallToGame)' == ''">true</InstallToGame>
+        <PackageId>FuckHoloKyle</PackageId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Reference Include="MelonLoader">
+            <HintPath>$(CVRPath)/MelonLoader/net35/MelonLoader.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="0Harmony">
+            <HintPath>$(CVRPath)/MelonLoader/net35/0Harmony.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+            <HintPath>$(CVRPath)/ChilloutVR_Data/Managed/UnityEngine.CoreModule.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="Assembly-CSharp">
+            <HintPath>$(CVRPath)/ChilloutVR_Data/Managed/Assembly-CSharp.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+    </ItemGroup>
+
+    <Target Name="InstallMod" AfterTargets="Build" Condition="'$(InstallToGame)' == 'true'">
+        <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(CVRPath)/Mods/"/>
+    </Target>
+
+</Project>
