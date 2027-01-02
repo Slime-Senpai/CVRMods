@@ -12,7 +12,7 @@ namespace Moe.Sli.SleepPoses.Pages;
 /// <summary>
 /// Configure an AAS (choose/change value, delete)
 /// </summary>
-public sealed class SettingPage
+public class SettingPage
 {
     private readonly Page _page = new(Main.ModName, "Setting");
     private readonly Category _values;

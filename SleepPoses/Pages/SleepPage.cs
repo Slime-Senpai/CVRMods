@@ -9,7 +9,7 @@ using ZLinq;
 
 namespace Moe.Sli.SleepPoses.Pages;
 
-public sealed class SleepPage
+public class SleepPage
 {
     private static readonly SleepPose[] Poses = [SleepPose.LeftSide, SleepPose.RightSide, SleepPose.Back, SleepPose.Upright];
 

@@ -9,7 +9,7 @@ namespace Moe.Sli.SleepPoses.Game;
 /// <summary>
 /// An entry of the Advanced Avatar Settings
 /// </summary>
-public sealed class AvatarSetting
+public class AvatarSetting
 {
     public string Id { get; }
     public string Name { get; }

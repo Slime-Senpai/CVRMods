@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace Moe.Sli.SleepPoses.Core;
 
-public sealed class PoseDetector
+public class PoseDetector
 {
     private const float Hysteresis = 0.6f;
 

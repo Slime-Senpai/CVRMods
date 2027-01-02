@@ -11,7 +11,7 @@ namespace Moe.Sli.SleepPoses.Pages;
 /// <summary>
 /// Choose which avatar settings a pose changes
 /// </summary>
-public sealed class PosePage
+public class PosePage
 {
     private readonly Page _page = new(Main.ModName, "Pose");
     private readonly AddSettingPage _addPage;

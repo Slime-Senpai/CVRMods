@@ -10,7 +10,7 @@ namespace Moe.Sli.SleepPoses.Pages;
 /// <summary>
 /// Page to add AAS to the pose
 /// </summary>
-public sealed class AddSettingPage
+public class AddSettingPage
 {
     private readonly Page _page = new(Main.ModName, "Add Setting");
     private readonly Category _settings;

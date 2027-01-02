@@ -4,7 +4,7 @@ using ZLinq;
 
 namespace Moe.Sli.SleepPoses.Core;
 
-public sealed class AvatarPoses
+public class AvatarPoses
 {
     public Dictionary<SleepPose, List<PoseEntry>> Poses { get; set; } = new();
 

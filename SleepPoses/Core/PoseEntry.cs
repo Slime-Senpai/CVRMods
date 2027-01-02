@@ -5,7 +5,7 @@ namespace Moe.Sli.SleepPoses.Core;
 /// <summary>
 /// What a pose sets a single avatar setting to
 /// </summary>
-public sealed class PoseEntry
+public class PoseEntry
 {
     public string Setting { get; set; } = "";
 

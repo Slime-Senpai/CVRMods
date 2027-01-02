@@ -6,11 +6,11 @@ using Moe.Sli.SleepPoses.Pages;
 using Main = Moe.Sli.SleepPoses.Main;
 
 [assembly: MelonGame("ChilloutVR", "ChilloutVR")]
-[assembly: MelonInfo(typeof(Main), Main.ModName, "1.0.0", "Slimoe (Slime-Senpai)")]
+[assembly: MelonInfo(typeof(Main), Main.ModName, "1.1.0", "Slimoe (Slime-Senpai)")]
 [assembly: MelonAuthorColor(255, 20, 120, 255)]
 [assembly: MelonColor(255, 55, 60, 170)]
-[assembly: AssemblyVersion("1.0.0")]
-[assembly: AssemblyFileVersion("1.0.0")]
+[assembly: AssemblyVersion("1.1.0")]
+[assembly: AssemblyFileVersion("1.1.0")]
 
 namespace Moe.Sli.SleepPoses;
 

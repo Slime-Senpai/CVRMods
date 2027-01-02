@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace Moe.Sli.ChatBoxHistory;
 
-public sealed class ChatMessage(string name, DateTime time, float distance, string text, Color colour) : UIElement(Component)
+public class ChatMessage(string name, DateTime time, float distance, string text, Color colour) : UIElement(Component)
 {
     private static readonly UIComponent Component = new(Main.ModName, "chat-message", "chat-message/chat-message.js", "chat-message/chat-message.css");
 

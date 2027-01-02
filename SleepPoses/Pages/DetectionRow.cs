@@ -10,7 +10,7 @@ namespace Moe.Sli.SleepPoses.Pages;
 /// <summary>
 /// Shows how the head is tilted right now
 /// </summary>
-public sealed class DetectionRow
+public class DetectionRow
 {
     private const float UpdateInterval = 0.1f;
 

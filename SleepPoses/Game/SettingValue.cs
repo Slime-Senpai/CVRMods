@@ -13,7 +13,7 @@ public enum SettingValueKind
 /// <summary>
 /// One value of a single avatar setting stored in a single animator parameter
 /// </summary>
-public sealed class SettingValue
+public class SettingValue
 {
     public string Parameter { get; }
     public SettingValueKind Kind { get; }
