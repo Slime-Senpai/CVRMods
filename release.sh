@@ -47,5 +47,10 @@ done
 
 if [[ "$1" == "save" ]]; then
     cp "$temp/hashes" "$saved_file"
-    echo "Saved to $saved_file"
+
+    while read -r mod version _; do
+        sed -i -E "s/^(\| \[$mod\]\($mod\) \|) [^|]* \|/\1 $version |/" README.md
+    done < "$saved_file"
+
+    echo "Saved to $saved_file and README.md"
 fi
